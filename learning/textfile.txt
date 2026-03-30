@@ -1,0 +1,5 @@
+# This is a comment (bash ignores lines starting with #)
+echo Hello Mbokani, the script is running!
+pwd
+ls -l
+#Add this comment
