@@ -1,6 +1,6 @@
 #!/bin/bash
 
-path="/home/devop-junior/backups/logs"
+path="/mnt/c/Users/USER/Desktop/linux-exercises/Nightly_Watchman/logs"
 today=$(date +%Y-%m-%d)
 file_path="$path/Disk_Usage_$today.txt"
 
